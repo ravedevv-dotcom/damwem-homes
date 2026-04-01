@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Damwem Homes</title>
+    <script src="https://unpkg.com/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+        body { font-family: 'Inter', sans-serif; }
+    </style>
+</head>
+<body class="bg-black text-white selection:bg-white selection:text-black">
+    <!-- Navbar -->
+    <nav id="navbar" class="fixed w-full top-0 z-50 transition-all duration-300 py-6 bg-black/80 backdrop-blur-md border-b border-gray-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center">
+                <a href="index.html" class="flex items-center space-x-2 group">
+                    <img src="WhatsApp Image 2025-12-18 at 18.45.11_5f2e29b6.jpg" alt="Damwem Homes Logo" class="h-10 w-auto rounded-md object-cover">
+                    <span class="text-2xl font-bold text-white tracking-tight">Damwem Homes</span>
+                </a>
+
+                <!-- Desktop Nav -->
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="index.html" class="nav-link text-sm font-medium text-gray-400 transition-colors hover:text-white">Home</a>
+                    <a href="properties.html" class="nav-link text-sm font-medium text-gray-400 transition-colors hover:text-white">Properties</a>
+                    <a href="about.html" class="nav-link text-sm font-medium text-gray-400 transition-colors hover:text-white">About Us</a>
+                    <a href="contact.html" class="nav-link text-sm font-medium text-white transition-colors hover:text-white">Contact</a>
+                    <a href="favorites.html" class="relative flex items-center justify-center p-2 rounded-full text-gray-400 hover:text-white transition-colors hover:bg-white/10">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-heart"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg>
+                        <span id="fav-count" class="hidden absolute top-0 right-0 flex h-4 w-4 items-center justify-center rounded-full bg-white text-[10px] font-bold text-black">0</span>
+                    </a>
+                </div>
+
+                <!-- Mobile menu button -->
+                <div class="md:hidden flex items-center space-x-4">
+                    <button id="mobile-menu-button" class="text-white hover:text-gray-300 focus:outline-none">
+                        <svg id="menu-icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-menu"><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="18" y2="18"/></svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Nav -->
+        <div id="mobile-menu" class="hidden md:hidden bg-black/95 backdrop-blur-md border-t border-gray-800">
+            <div class="px-4 pt-2 pb-6 space-y-2">
+                <a href="index.html" class="mobile-nav-link block px-3 py-3 rounded-md text-base font-medium text-gray-400 hover:bg-white/5 hover:text-white">Home</a>
+                <a href="properties.html" class="mobile-nav-link block px-3 py-3 rounded-md text-base font-medium text-gray-400 hover:bg-white/5 hover:text-white">Properties</a>
+                <a href="about.html" class="mobile-nav-link block px-3 py-3 rounded-md text-base font-medium text-gray-400 hover:bg-white/5 hover:text-white">About Us</a>
+                <a href="contact.html" class="mobile-nav-link block px-3 py-3 rounded-md text-base font-medium text-white bg-white/10">Contact</a>
+                <a href="favorites.html" class="mobile-nav-link block px-3 py-3 rounded-md text-base font-medium text-gray-400 hover:bg-white/5 hover:text-white">Favorites</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Header -->
+    <header class="pt-40 pb-24 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto text-center">
+        <h1 class="text-5xl md:text-7xl font-bold tracking-tighter mb-8">Get in Touch</h1>
+        <p class="text-xl text-gray-400 font-light leading-relaxed max-w-4xl mx-auto">
+            Whether you're looking to buy, sell, or simply explore your options, our team of experts is here to assist you every step of the way.
+        </p>
+    </header>
+
+    <!-- Main Content -->
+    <main class="pb-24 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-16">
+            <div class="space-y-12">
+                <div>
+                    <h2 class="text-sm font-bold tracking-[0.2em] text-gray-400 uppercase mb-2">Contact Details</h2>
+                    <h3 class="text-4xl md:text-5xl font-bold tracking-tight mb-8">Let's Connect</h3>
+                    <p class="text-gray-400 font-light leading-relaxed mb-12 text-lg">
+                        Reach out to us to schedule a viewing, request a property valuation, or discuss your real estate needs.
+                    </p>
+                </div>
+
+                <div class="space-y-8">
+                    <div class="flex items-start space-x-6">
+                        <div class="bg-zinc-900 p-4 rounded-full">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-white"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+                        </div>
+                        <div>
+                            <h4 class="text-xl font-semibold mb-2">Our Office</h4>
+                            <p class="text-gray-400 font-light leading-relaxed">Sunnyvale Estate, Dakwo District,<br />Lokogoma Abuja, Nigeria.</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start space-x-6">
+                        <div class="bg-zinc-900 p-4 rounded-full">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-white"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                        </div>
+                        <div>
+                            <h4 class="text-xl font-semibold mb-2">Phone</h4>
+                            <p class="text-gray-400 font-light leading-relaxed">
+                                <a href="tel:+2347039469757" class="hover:text-white transition-colors block">07039469757</a>
+                                <a href="tel:+2349059625191" class="hover:text-white transition-colors block">09059625191</a>
+                            </p>
+                        </div>
+                    </div>
+                    <div class="flex items-start space-x-6">
+                        <div class="bg-zinc-900 p-4 rounded-full">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-white"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                        </div>
+                        <div>
+                            <h4 class="text-xl font-semibold mb-2">Email</h4>
+                            <p class="text-gray-400 font-light leading-relaxed">
+                                <a href="mailto:Damwemhomes@gmail.com" class="hover:text-white transition-colors">Damwemhomes@gmail.com</a>
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="pt-6">
+                        <p class="text-sm font-medium mb-4 uppercase tracking-wider text-gray-300">Follow Us</p>
+                        <div class="flex space-x-4">
+                            <a href="https://wa.me/2347039469757" target="_blank" class="bg-zinc-900 p-3 rounded-full hover:bg-white hover:text-black transition-all duration-300">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-message-circle"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>
+                            </a>
+                            <a href="https://www.instagram.com/damwem_homes_and_properties_" target="_blank" class="bg-zinc-900 p-3 rounded-full hover:bg-white hover:text-black transition-all duration-300">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-instagram"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
+                            </a>
+                            <a href="https://facebook.com/damwemhomes" target="_blank" class="bg-zinc-900 p-3 rounded-full hover:bg-white hover:text-black transition-all duration-300">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-facebook"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-zinc-900 p-10 border border-gray-800">
+                <h3 class="text-3xl font-bold tracking-tight mb-8">Send a Message</h3>
+                <form id="contact-form" class="space-y-6">
+                    <div>
+                        <label class="block text-sm font-medium text-gray-400 mb-2 uppercase tracking-wider">Full Name</label>
+                        <input type="text" name="name" required class="w-full bg-black border border-gray-800 text-white px-4 py-4 rounded-none focus:outline-none focus:border-gray-500 transition-colors" placeholder="John Doe">
+                    </div>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div>
+                            <label class="block text-sm font-medium text-gray-400 mb-2 uppercase tracking-wider">Email Address</label>
+                            <input type="email" name="email" required class="w-full bg-black border border-gray-800 text-white px-4 py-4 rounded-none focus:outline-none focus:border-gray-500 transition-colors" placeholder="john@example.com">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-gray-400 mb-2 uppercase tracking-wider">Phone Number</label>
+                            <input type="tel" name="phone" class="w-full bg-black border border-gray-800 text-white px-4 py-4 rounded-none focus:outline-none focus:border-gray-500 transition-colors" placeholder="+234 800 000 0000">
+                        </div>
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium text-gray-400 mb-2 uppercase tracking-wider">Message</label>
+                        <textarea name="message" required rows="5" class="w-full bg-black border border-gray-800 text-white px-4 py-4 rounded-none focus:outline-none focus:border-gray-500 transition-colors resize-none" placeholder="How can we help you?"></textarea>
+                    </div>
+                    <button type="submit" class="w-full bg-white text-black px-8 py-4 rounded-none font-bold uppercase tracking-widest hover:bg-gray-200 transition-all duration-300 flex items-center justify-center group">
+                        Send Message
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="ml-3 h-5 w-5 group-hover:translate-x-1 transition-transform"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></svg>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-black text-white border-t border-gray-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+                <div>
+                    <div class="flex items-center space-x-2 mb-6">
+                        <img src="WhatsApp Image 2025-12-18 at 18.45.11_5f2e29b6.jpg" alt="Damwem Homes Logo" class="h-10 w-auto rounded-md object-cover">
+                        <span class="text-2xl font-bold tracking-tight">Damwem Homes</span>
+                    </div>
+                    <p class="text-gray-400 leading-relaxed">
+                        Premium real estate solutions tailored for you. Discover your dream home with our expert team in Abuja.
+                    </p>
+                </div>
+
+                <div>
+                    <h3 class="text-lg font-semibold mb-6 tracking-wide uppercase text-gray-300">Quick Links</h3>
+                    <div class="space-y-4">
+                        <a href="index.html" class="block text-gray-400 hover:text-white transition-colors">Home</a>
+                        <a href="properties.html" class="block text-gray-400 hover:text-white transition-colors">Properties</a>
+                        <a href="about.html" class="block text-gray-400 hover:text-white transition-colors">About Us</a>
+                        <a href="contact.html" class="block text-gray-400 hover:text-white transition-colors">Contact</a>
+                    </div>
+                </div>
+
+                <div>
+                    <h3 class="text-lg font-semibold mb-6 tracking-wide uppercase text-gray-300">Contact Info</h3>
+                    <div class="space-y-4 text-gray-400">
+                        <p class="flex items-center space-x-3">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-gray-500"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                            <a href="mailto:Damwemhomes@gmail.com" class="hover:text-white transition-colors">Damwemhomes@gmail.com</a>
+                        </p>
+                        <p class="flex items-center space-x-3">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-gray-500"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                            <a href="tel:+2347039469757" class="hover:text-white transition-colors">07039469757</a>
+                        </p>
+                        <p class="flex items-start space-x-3">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-gray-500 shrink-0 mt-1"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+                            <span>Sunnyvale Estate, Dakwo District, Lokogoma Abuja.</span>
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="border-t border-gray-800 mt-16 pt-8 text-center text-gray-500 text-sm">
+                <p>&copy; 2026 Damwem Homes. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script type="module" src="script.js"></script>
+</body>
+</html>
